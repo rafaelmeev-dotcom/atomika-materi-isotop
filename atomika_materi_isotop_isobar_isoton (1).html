@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ATOMIKA | Isotop, Isobar, dan Isoton</title>
+<style>
+:root{--bg:#07111f;--panel:#102139;--panel2:#0a192a;--cyan:#45e2f5;--blue:#568cff;--purple:#ad91ff;--text:#edf6ff;--muted:#a9bbd0;--line:#2a4564;--green:#58e3a1;--red:#ff8094}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#1a2d55 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 Segoe UI,Arial,sans-serif}
+header{padding:38px 6%;background:linear-gradient(120deg,#102b4cdd,#211d4add);border-bottom:1px solid var(--line)}.hero{max-width:1100px;margin:auto}.kicker,.tag{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px}h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:12px 0}h1 span{color:var(--cyan)}.hero p,.muted{color:var(--muted)}
+main{max-width:1100px;margin:28px auto;padding:0 18px;display:grid;grid-template-columns:230px 1fr;gap:22px}nav,.card{background:linear-gradient(145deg,#11243a,#0d1b2d);border:1px solid var(--line);border-radius:18px}nav{padding:18px;height:max-content;position:sticky;top:16px}nav b{display:block;color:var(--cyan);margin-bottom:10px}nav a{display:block;text-decoration:none;color:var(--muted);padding:8px 10px;border-radius:9px;font-size:14px}nav a:hover{background:#1b3655;color:white}.content{min-width:0}.card{padding:24px;margin-bottom:18px}h2{font-size:25px;margin:5px 0 14px}h3{margin:8px 0;color:#dcecff}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.mini{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:16px}.mini p{color:var(--muted);margin-bottom:4px}.mini strong{color:var(--cyan)}.symbol{font-size:26px;color:var(--cyan);font-weight:800;text-align:center;padding:12px}.formula{background:#081625;border:1px solid #315273;border-radius:14px;padding:16px;text-align:center;font-size:21px;font-weight:800;color:var(--cyan);margin:14px 0}.example{border-left:3px solid var(--purple);padding:11px 15px;background:#101d31;border-radius:0 10px 10px 0;margin:12px 0}
+label{display:block;color:var(--muted);font-size:13px;margin:10px 0 5px}input{width:100%;padding:11px;border-radius:10px;border:1px solid #36516f;background:#081625;color:white;font:inherit}button{border:0;border-radius:10px;padding:11px 16px;background:linear-gradient(90deg,#267fd4,#5369e8);color:white;font-weight:700;cursor:pointer;margin:12px 7px 0 0}button:hover{filter:brightness(1.15)}.result{margin-top:15px;padding:16px;background:#081625;border:1px solid #315273;border-radius:13px;min-height:70px}.good{color:var(--green);font-weight:800}.bad{color:var(--red);font-weight:800}.question{padding:15px 0;border-bottom:1px solid var(--line)}.question:last-child{border:0}.question p{font-weight:650;margin:0 0 8px}.question label{display:flex;gap:8px;align-items:center;color:var(--text);margin:6px 0}.question input{width:auto}#score{font-weight:800;color:var(--cyan);margin-top:12px}
+table{width:100%;border-collapse:collapse;margin-top:12px}th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line)}th{color:var(--cyan)}footer{text-align:center;color:var(--muted);padding:25px;font-size:13px}
+@media(max-width:760px){main{grid-template-columns:1fr}nav{position:static;display:flex;flex-wrap:wrap;gap:4px}nav b{width:100%}.grid{grid-template-columns:1fr}.card{padding:18px}table{font-size:13px}}
+</style></head>
+<body>
+<header><div class="hero"><div class="kicker">ATOMIKA • KIMIA SMA KELAS X • MODUL 04</div><h1>Isotop, Isobar <span>&</span><br>Isoton</h1><p>Tiga istilah yang mirip, tetapi memiliki arti berbeda. Pelajari cara membedakannya melalui nomor atom, nomor massa, dan jumlah neutron.</p></div></header>
+<main>
+<nav><b>NAVIGASI MODUL</b><a href="#tujuan">Tujuan belajar</a><a href="#konsep">Tiga konsep utama</a><a href="#banding">Tabel perbandingan</a><a href="#contoh">Contoh soal</a><a href="#lab">Lab perbandingan</a><a href="#kuis">Kuis evaluasi</a></nav>
+<div class="content">
+<section class="card" id="tujuan"><div class="tag">01 • TARGET BELAJAR</div><h2>Apa yang akan kamu kuasai?</h2><div class="grid"><div class="mini">🔹 Menjelaskan pengertian <strong>isotop</strong>.</div><div class="mini">🔹 Menjelaskan pengertian <strong>isobar</strong>.</div><div class="mini">🔹 Menjelaskan pengertian <strong>isoton</strong>.</div></div><p class="muted">Kunci utama: perhatikan apakah yang sama adalah nomor atom (Z), nomor massa (A), atau jumlah neutron (N).</p></section>
+<section class="card" id="konsep"><div class="tag">02 • TIGA KONSEP UTAMA</div><h2>Apa perbedaannya?</h2>
+<div class="grid">
+<div class="mini"><div class="symbol">ISOTOP</div><h3>Z sama, A berbeda</h3><p>Atom-atom dari unsur yang sama, memiliki jumlah proton sama, tetapi jumlah neutron berbeda.</p><div class="formula">Z₁ = Z₂<br><small>A₁ ≠ A₂</small></div><p><b>Contoh:</b> ¹²₆C dan ¹⁴₆C</p></div>
+<div class="mini"><div class="symbol">ISOBAR</div><h3>A sama, Z berbeda</h3><p>Atom-atom dari unsur berbeda yang memiliki nomor massa sama.</p><div class="formula">A₁ = A₂<br><small>Z₁ ≠ Z₂</small></div><p><b>Contoh:</b> ⁴⁰₁₈Ar dan ⁴⁰₂₀Ca</p></div>
+<div class="mini"><div class="symbol">ISOTON</div><h3>N sama, Z berbeda</h3><p>Atom-atom dari unsur berbeda yang memiliki jumlah neutron sama.</p><div class="formula">N₁ = N₂<br><small>Z₁ ≠ Z₂</small></div><p><b>Contoh:</b> ¹⁴₆C dan ¹⁵₇N</p></div>
+</div>
+<div class="example"><b>Ingat rumus neutron:</b> N = A − Z. Hitung jumlah neutron terlebih dahulu jika ingin memeriksa apakah dua atom termasuk isoton.</div></section>
+<section class="card" id="banding"><div class="tag">03 • RINGKASAN PERBANDINGAN</div><h2>Bandingkan ciri-cirinya</h2><table><thead><tr><th>Jenis</th><th>Yang sama</th><th>Yang berbeda</th><th>Contoh</th></tr></thead><tbody>
+<tr><td><b>Isotop</b></td><td>Nomor atom (Z)</td><td>Nomor massa (A)</td><td>¹²₆C dan ¹⁴₆C</td></tr>
+<tr><td><b>Isobar</b></td><td>Nomor massa (A)</td><td>Nomor atom (Z)</td><td>⁴⁰₁₈Ar dan ⁴⁰₂₀Ca</td></tr>
+<tr><td><b>Isoton</b></td><td>Jumlah neutron (N)</td><td>Nomor atom (Z)</td><td>¹⁴₆C dan ¹⁵₇N</td></tr>
+</tbody></table><p class="muted">Catatan: untuk atom netral, jumlah proton sama dengan jumlah elektron. Istilah isotop, isobar, dan isoton membandingkan inti atom.</p></section>
+<section class="card" id="contoh"><div class="tag">04 • CONTOH SOAL</div><h2>Latihan memahami hubungan</h2>
+<div class="example"><b>Contoh 1 — ¹²₆C dan ¹⁴₆C</b><br>Keduanya memiliki Z = 6, tetapi A berbeda (12 dan 14). Jadi, keduanya merupakan <b>isotop</b>.</div>
+<div class="example"><b>Contoh 2 — ⁴⁰₁₈Ar dan ⁴⁰₂₀Ca</b><br>Keduanya memiliki A = 40, tetapi Z berbeda (18 dan 20). Jadi, keduanya merupakan <b>isobar</b>.</div>
+<div class="example"><b>Contoh 3 — ¹⁴₆C dan ¹⁵₇N</b><br>Neutron C = 14 − 6 = 8. Neutron N = 15 − 7 = 8. Jumlah neutron sama, sehingga keduanya merupakan <b>isoton</b>.</div></section>
+<section class="card" id="lab"><div class="tag">05 • LAB INTERAKTIF</div><h2>Bandingkan dua atom</h2><p class="muted">Masukkan nomor atom (Z) dan nomor massa (A) untuk Atom 1 dan Atom 2. Sistem akan menghitung neutron dan mengidentifikasi hubungan keduanya.</p>
+<div class="grid">
+<div class="mini"><h3>Atom 1</h3><label for="z1">Nomor atom Z₁</label><input id="z1" type="number" min="1" max="118" value="6"><label for="a1">Nomor massa A₁</label><input id="a1" type="number" min="1" max="300" value="12"></div>
+<div class="mini"><h3>Atom 2</h3><label for="z2">Nomor atom Z₂</label><input id="z2" type="number" min="1" max="118" value="6"><label for="a2">Nomor massa A₂</label><input id="a2" type="number" min="1" max="300" value="14"></div>
+<div class="mini"><h3>Petunjuk</h3><p>Masukkan nilai bulat. Nomor massa harus sama dengan atau lebih besar dari nomor atom.</p><p>Neutron = A − Z.</p></div>
+</div><button onclick="compare()">Bandingkan atom</button><button onclick="setExample()" style="background:#334b68">Contoh isobar</button><button onclick="setIsoton()" style="background:#334b68">Contoh isoton</button><div class="result" id="labResult" aria-live="polite">Tekan tombol Bandingkan atom untuk melihat hasil.</div></section>
+<section class="card" id="kuis"><div class="tag">06 • UJI PEMAHAMAN</div><h2>Kuis evaluasi</h2><p class="muted">Pilih satu jawaban pada setiap soal, lalu periksa hasilnya.</p>
+<form id="quiz">
+<div class="question"><p>1. Dua atom dengan nomor atom sama tetapi nomor massa berbeda disebut ...</p><label><input type="radio" name="q1" value="a"> isotop</label><label><input type="radio" name="q1" value="b"> isobar</label><label><input type="radio" name="q1" value="c"> isoton</label></div>
+<div class="question"><p>2. Pasangan ⁴⁰₁₈Ar dan ⁴⁰₂₀Ca merupakan ...</p><label><input type="radio" name="q2" value="a"> isotop</label><label><input type="radio" name="q2" value="b"> isobar</label><label><input type="radio" name="q2" value="c"> isoton</label></div>
+<div class="question"><p>3. Jumlah neutron pada ¹⁵₇N adalah ...</p><label><input type="radio" name="q3" value="a"> 7</label><label><input type="radio" name="q3" value="b"> 8</label><label><input type="radio" name="q3" value="c"> 15</label></div>
+<div class="question"><p>4. Pasangan yang merupakan isoton adalah ...</p><label><input type="radio" name="q4" value="a"> ¹²₆C dan ¹⁴₆C</label><label><input type="radio" name="q4" value="b"> ²³₁₁Na dan ²⁴₁₂Mg</label><label><input type="radio" name="q4" value="c"> ⁴⁰₁₈Ar dan ⁴⁰₂₀Ca</label></div>
+<div class="question"><p>5. Ciri utama isobar adalah memiliki ...</p><label><input type="radio" name="q5" value="a"> jumlah proton sama</label><label><input type="radio" name="q5" value="b"> jumlah neutron sama</label><label><input type="radio" name="q5" value="c"> nomor massa sama</label></div>
+<button type="button" onclick="checkQuiz()">Periksa jawaban</button><button type="reset" style="background:#334b68" onclick="document.getElementById('score').textContent=''">Ulangi kuis</button></form><div id="score" aria-live="polite"></div></section>
+</div></main><footer>ATOMIKA • Media pembelajaran interaktif Struktur Atom • Modul 04</footer>
+<script>
+function compare(){
+ const z1=Number(document.getElementById('z1').value),a1=Number(document.getElementById('a1').value),z2=Number(document.getElementById('z2').value),a2=Number(document.getElementById('a2').value),out=document.getElementById('labResult');
+ if(![z1,a1,z2,a2].every(Number.isInteger)||z1<1||z2<1||z1>118||z2>118||a1<z1||a2<z2||a1>300||a2>300){out.innerHTML='<span class="bad">Input tidak valid.</span> Pastikan semua angka bulat, Z antara 1–118, dan A ≥ Z.';return}
+ const n1=a1-z1,n2=a2-z2;let relation='';
+ if(z1===z2&&a1===a2)relation='<span class="good">Keduanya merupakan atom dari nuklida yang sama berdasarkan A dan Z.</span>';
+ else if(z1===z2)relation='<span class="good">ISOTOP</span> — nomor atom sama, nomor massa berbeda.';
+ else if(a1===a2)relation='<span class="good">ISOBAR</span> — nomor massa sama, nomor atom berbeda.';
+ else if(n1===n2)relation='<span class="good">ISOTON</span> — jumlah neutron sama, nomor atom berbeda.';
+ else relation='<span class="bad">Bukan isotop, isobar, maupun isoton</span> — tidak ada nilai Z, A, atau N yang sama sesuai definisinya.';
+ out.innerHTML='<div class="grid"><div class="mini"><b>Atom 1</b><br>Z = '+z1+' • A = '+a1+' • N = '+n1+'</div><div class="mini"><b>Atom 2</b><br>Z = '+z2+' • A = '+a2+' • N = '+n2+'</div></div><p style="font-size:18px;margin-bottom:4px">'+relation+'</p>';
+}
+function setExample(){document.getElementById('z1').value=18;document.getElementById('a1').value=40;document.getElementById('z2').value=20;document.getElementById('a2').value=40;compare()}
+function setIsoton(){document.getElementById('z1').value=6;document.getElementById('a1').value=14;document.getElementById('z2').value=7;document.getElementById('a2').value=15;compare()}
+function checkQuiz(){const ans={q1:'a',q2:'b',q3:'b',q4:'b',q5:'c'};let score=0,done=0;for(const [q,a] of Object.entries(ans)){const pick=document.querySelector('input[name="'+q+'"]:checked');if(pick){done++;if(pick.value===a)score++}}const el=document.getElementById('score');if(done<5){el.textContent='Kamu baru menjawab '+done+' dari 5 soal. Lengkapi semua jawaban dahulu.';return}const msg=['Ayo pelajari kembali tiga konsep utama.','Terus berlatih dan perhatikan perbedaan Z, A, dan N.','Cukup baik! Periksa kembali contoh soal.','Bagus! Kamu mulai menguasai materi.','Sangat baik! Pemahamanmu kuat.','Sempurna! Semua jawaban benar.'];el.textContent='Skor: '+score+'/5 — '+(score*20)+'%. '+msg[score]}
+compare();
+</script></body></html>
